@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Habitasu - 習慣化をサポートするアプリ。三日坊主を克服し、理想の自分を手に入れよう。">
+    <title>Habitasu - 習慣化サポートアプリ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Habitasu" class="logo-img">
+            </a>
+            <nav class="nav">
+                <a href="#concerns" class="nav-link">悩み</a>
+                <a href="#features" class="nav-link">特徴</a>
+                <a href="#pricing" class="nav-link">料金</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+            <a href="#cta" class="btn btn-primary header-cta">今すぐ始める</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="#concerns" class="nav-link">悩み</a>
+        <a href="#features" class="nav-link">特徴</a>
+        <a href="#pricing" class="nav-link">料金</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#cta" class="btn btn-primary">今すぐ始める</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    ✨ β版特別価格: 無料 (通常 ¥6,980)
+                </div>
+                <h1 class="hero-title">
+                    続かないのは、<br>
+                    <span class="gradient-text">意志不足</span>じゃない
+                </h1>
+                <p class="hero-description">
+                    ダイエット、運動、自炊...三日坊主で終わっていませんか？<br>
+                    Habitasuは、<span class="gradient-text-sm">コミュニティの力</span>で習慣化を実現します
+                </p>
+
+                <form class="hero-form" id="hero-form">
+                    <input type="email" class="form-input" placeholder="メールアドレスを入力" required>
+                    <button type="submit" class="btn btn-primary btn-lg">無料トライアル開始</button>
+                </form>
+
+                <p class="hero-note">✓ クレジットカード不要 ✓ 14日間無料 ✓ いつでもキャンセル可能</p>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/hero_phone_mockup.png" alt="Habitasu App Screen" class="hero-mockup-img">
+            </div>
+        </div>
+        <div class="hero-bg-gradient"></div>
+    </section>
+
+    <!-- Concerns Section -->
+    <section class="concerns" id="concerns">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">こんなお悩みありませんか？</h2>
+                <p class="section-description">続かない理由は「意志不足」ではなく、孤独な環境でした</p>
+            </div>
+            <div class="concerns-grid">
+                <div class="concern-card">
+                    <div class="concern-icon">😓</div>
+                    <h3>ダイエットが続かない</h3>
+                </div>
+                <div class="concern-card">
+                    <div class="concern-icon">🏃</div>
+                    <h3>運動が三日坊主</h3>
+                </div>
+                <div class="concern-card">
+                    <div class="concern-icon">⏰</div>
+                    <h3>忙しくて時間がない</h3>
+                    <p>毎日の生活が忙しく、新しい習慣を取り入れる余裕がない。</p>
+                </div>
+                <div class="concern-card">
+                    <div class="concern-icon">📊</div>
+                    <h3>進捗がわからない</h3>
+                    <p>どれだけ続けているのか、成長が実感できない。</p>
+                </div>
+                <div class="concern-card">
+                    <div class="concern-icon">🎯</div>
+                    <h3>モチベーションが続かない</h3>
+                    <p>最初はやる気があっても、徐々にモチベーションが下がる。</p>
+                </div>
+                <div class="concern-card">
+                    <div class="concern-icon">🔄</div>
+                    <h3>同じ失敗を繰り返す</h3>
+                    <p>何度チャレンジしても、結局同じところで挫折してしまう。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Habitasuの価値</h2>
+                <p class="section-description">一人じゃないから続けられる。コミュニティの力で習慣を定着</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="20" cy="20" r="15" />
+                            <path d="M20 12v8l5 3" />
+                        </svg>
+                    </div>
+                    <h3>継続の仕組み</h3>
+                    <p>科学的に証明された習慣化メソッドで、無理なく継続できる仕組みを提供します。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M30 25v5a2 2 0 01-2 2H12a2 2 0 01-2-2v-5" />
+                            <path d="M20 8v17" />
+                            <path d="M14 14l6-6 6 6" />
+                        </svg>
+                    </div>
+                    <h3>進捗の可視化</h3>
+                    <p>毎日の達成が一目でわかる。成長を実感しながらモチベーションを維持。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="15" cy="15" r="5" />
+                            <circle cx="25" cy="15" r="5" />
+                            <path d="M8 32v-2a6 6 0 016-6h4" />
+                            <path d="M22 32v-2a6 6 0 016-6h4" />
+                        </svg>
+                    </div>
+                    <h3>仲間と励まし合い</h3>
+                    <p>同じ目標を持つ仲間とつながり、お互いに励まし合いながら習慣化を目指せます。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="8" y="8" width="24" height="24" rx="3" />
+                            <line x1="8" y1="15" x2="32" y2="15" />
+                            <line x1="15" y1="32" x2="15" y2="15" />
+                        </svg>
+                    </div>
+                    <h3>柔軟なカスタマイズ</h3>
+                    <p>自分のペースで設定可能。あなたのライフスタイルに合わせた習慣づくり。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 5l4 8 9 1-6.5 6.5 1.5 9-8-4-8 4 1.5-9L7 14l9-1z" />
+                        </svg>
+                    </div>
+                    <h3>達成感と報酬</h3>
+                    <p>バッジや報酬でモチベーションアップ。達成するたびに楽しさが増します。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 5L10 20h10l-2 15 12-15H20l2-15z" />
+                        </svg>
+                    </div>
+                    <h3>スマート通知</h3>
+                    <p>最適なタイミングでリマインド。忘れずに続けられる環境を構築します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Function Overview Section -->
+    <section class="function-overview" id="function-overview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">機能概要</h2>
+                <p class="section-description">シンプルで直感的な機能で、習慣化をサポート</p>
+            </div>
+            <div class="function-grid-3">
+                <div class="function-card-new">
+                    <div class="function-image-new">
+                        <img src="assets/function_home.png" alt="ホーム画面">
+                    </div>
+                    <div class="function-content-new">
+                        <h3>ホーム</h3>
+                        <p>今週の目標と達成率をひと目で確認。毎日の習慣をワンタップでチェック完了。</p>
+                    </div>
+                </div>
+                <div class="function-card-new">
+                    <div class="function-image-new">
+                        <img src="assets/function_community.png" alt="コミュニティ画面">
+                    </div>
+                    <div class="function-content-new">
+                        <h3>コミュニティ</h3>
+                        <p>同じ目標の仲間と繋がり、日々の記録を共有。励まし合いながら継続できます。</p>
+                    </div>
+                </div>
+                <div class="function-card-new">
+                    <div class="function-image-new">
+                        <img src="assets/function_coach.png" alt="コーチ画面">
+                    </div>
+                    <div class="function-content-new">
+                        <h3>コーチ</h3>
+                        <p>専属コーチがあなたをサポート。チャットで相談、定期的なフィードバックを受けられます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section" id="values">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Habitasuが大切にすること</h2>
+            </div>
+            <div class="values-grid">
+                <div class="values-column">
+                    <div class="value-card">
+                        <h3 class="value-title">成果より「続いている日々」</h3>
+                        <p>数値目標ではなく、習慣として定着することを大切にします</p>
+                    </div>
+                    <div class="value-card">
+                        <h3 class="value-title">完璧を求めず「できたこと」を認める</h3>
+                        <p>小さな成功を積み重ねることで、自己肯定感を高めます</p>
+                    </div>
+                    <div class="value-card">
+                        <h3 class="value-title">比較ではなく「自分のペース」</h3>
+                        <p>他人と比べず、自分自身の成長にフォーカスします</p>
+                    </div>
+                </div>
+                <div class="values-image">
+                    <img src="assets/values_comfort_image.png" alt="Habitasu App">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">利用者の声</h2>
+                <p class="section-description">実際にHabitasuで習慣化に成功したユーザーの声</p>
+            </div>
+            <div class="testimonials-grid-new">
+                <div class="testimonial-card-new">
+                    <h3 class="testimonial-title">仲間効果で自炊が続く</h3>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        一度間食してしまうとそのままどんどん食べ続けてしまっていたのですが、このサービスを利用することで歯止めが効くようになりました。毎日の自炊がカウントされるので、どんどん数字を積み上げたくなります。
+                    </p>
+                    <p class="testimonial-text">仲間の自炊の内容も見れるので、自分ももっと緑色の野菜を増やさないとなって気持ちにさせてくれます。</p>
+                </div>
+                <div class="testimonial-card-new">
+                    <h3 class="testimonial-title">健康診断が気になり始めた方に</h3>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        食生活の乱れが数値に現れ方はもちろん、普段から健康に気を付けている方にも、おすすめのサービスです。食材から料理に関する知識、確かな情報を提供してくれるので、食生活を見直すきっかけに最適です。
+                    </p>
+                    <p class="testimonial-text">継続サポートで自炊に自信が無くても、取り組む意識向上に貢献します。</p>
+                </div>
+                <div class="testimonial-card-new">
+                    <h3 class="testimonial-title">程よい距離感</h3>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        都度フィードバックやリマインド機能があるので、モチベーションの維持になります。個人でモチベーションのある人は、究極的にはパーソナルトレーナーと契約することになると思うが、それほどではなく、かつ危機感を感じている人にぜひ使って欲しいです。
+                    </p>
+                    <p class="testimonial-text">会社と契約して、健康診断と合わせて希望者に提供されるなど、会社側の取り組みとして検討されるようなサービスになるとより可能性が広がると思いました。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">料金体系</h2>
+            </div>
+            <div class="pricing-unified">
+                <div class="price-card-unified">
+                    <!-- Monthly Price Header -->
+                    <div class="price-monthly-header">
+                        <span class="monthly-price">6,980円</span>
+                        <span class="monthly-unit">（税別）/月</span>
+                    </div>
+
+                    <!-- Yearly Price Section -->
+                    <div class="price-yearly-section">
+                        <div class="yearly-badge">年額なら2ヶ月分お得に！</div>
+                        <div class="yearly-note">（実質 月額 4,980円）</div>
+                        <div class="yearly-price-row">
+                            <span class="yearly-amount">69,800</span>
+                            <span class="yearly-unit">（税別）/年</span>
+                        </div>
+                    </div>
+
+                    <!-- Features List -->
+                    <div class="price-features-unified">
+                        <div class="feature-row-unified">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12" />
+                            </svg>
+                            <span>コーチによるサポート</span>
+                        </div>
+                        <div class="feature-row-unified">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12" />
+                            </svg>
+                            <span>コミュニティへの参加</span>
+                        </div>
+                        <div class="feature-row-unified">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12" />
+                            </svg>
+                            <span>日々のフィードバック</span>
+                        </div>
+                        <div class="feature-row-unified">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12" />
+                            </svg>
+                            <span>目標管理</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">よくあるご質問</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>他の習慣化アプリと何が違いますか？</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>「一人で頑張らせない」仕組みと、「人」によるサポートが最大の特徴です。AIによる自動返信や、単なる記録ツールではありません。専属の人間コーチと仲間があなたの生活に寄り添います。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>どんな人におすすめですか？</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>「これまで何度もダイエットや習慣化に挫折してきた」という方におすすめです。厳しい食事制限や激しい運動が苦手な方、一人だとどうしてもサボってしまう方、忙しくてジムに通う時間がない方に最適です。
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>コーチはAIですか？</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>いいえ、AIではなく「人」が専属コーチとして担当します。機械的な自動返信は一切ありません。あなたの生活リズム、性格、その時の気持ちの揺らぎまでを理解し、親身になってサポートします。
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>コーチへの相談回数に制限はありますか？</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>いいえ、相談は「無制限」です。回数を気にすることなく、いつでも何度でもご相談いただけます。もちろん、何度相談しても追加料金は一切かかりません。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>料金はいくらですか？</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>月額払い: 6,980円（税別）、年額払い: 69,800円（税別）です。年額払いは2ヶ月分お得にご利用いただけます。現在β版特別価格として1,980円でご利用いただけます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-content">
+                <img src="assets/cta_logo.png" alt="Habitasu" class="cta-logo">
+                <h2>今日から、一人じゃない習慣化を</h2>
+                <p>Habitasuで、続けられる自分に出会いませんか？</p>
+                <form class="cta-form" id="cta-form">
+                    <input type="email" class="cta-input" placeholder="メールアドレスを入力" required>
+                    <button type="submit" class="btn btn-white btn-lg">無料トライアル開始</button>
+                </form>
+                <p class="cta-note">✓ クレジットカード不要 ✓ 14日間無料 ✓ いつでもキャンセル可能</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <nav class="footer-nav">
+                    <a href="https://habitasu.com/privacy">プライバシーポリシー</a>
+                    <a href="https://habitasu.com/tokusho">特定商取引に基づく表記</a>
+                    <a href="https://habitasu.com/terms">利用規約</a>
+                    <a href="https://habitasu.com/contact">お問い合わせ</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
